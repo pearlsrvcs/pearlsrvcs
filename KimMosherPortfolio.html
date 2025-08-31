@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kim Mosher | Portfolio (Dark Mode)</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #121212; color: #e0e0e0; line-height: 1.6; }
+header { background: #1f1f1f; color: #fff; padding: 20px 40px; text-align: center; }
+header h1 { margin: 0; font-size: 2em; }
+header p { margin: 5px 0; font-size: 1em; color: #ccc; }
+
+section { padding: 40px; max-width: 900px; margin: auto; }
+h2 { border-bottom: 2px solid #444; padding-bottom: 10px; margin-bottom: 20px; color: #fff; }
+
+.achievement-card { 
+    background: #1f1f1f; 
+    border-radius: 8px; 
+    padding: 20px; 
+    margin-bottom: 20px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.6); 
+    opacity: 0; 
+    transform: translateY(30px); 
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out; 
+}
+
+.achievement-card.visible { opacity: 1; transform: translateY(0); }
+
+.dashboard-bar { margin-bottom: 20px; }
+.dashboard-bar label { display: block; font-weight: bold; margin-bottom: 5px; color: #fff; }
+
+.bar-container { background: #333; border-radius: 8px; overflow: hidden; position: relative; }
+.bar { text-align: right; padding: 5px 10px; border-radius: 8px; font-weight: bold; color: #fff; transition: width 1s ease-in-out, transform 0.3s ease, box-shadow 0.3s ease; }
+
+.bar-container:hover .bar {
+    transform: scaleY(1.05);
+    box-shadow: 0 0 12px rgba(255,255,255,0.5);
+}
+
+.bar-container:hover::after {
+    content: attr(title);
+    position: absolute;
+    right: 0;
+    top: -30px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+    font-size: 0.85em;
+}
+
+.company-badge {
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9em;
+    display: inline-block;
+    margin-right: 8px;
+    vertical-align: middle;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.company-badge:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+ul { margin: 0; padding-left: 20px; }
+.metric { font-weight: bold; color: #fff; }
+a { color: #1e90ff; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Kim R. Mosher</h1>
+    <p>kim.ree.mosher@gmail.com | +1 (256) 606-2139 | www.linkedin.com/in/kimmosher | Crane Hill, Alabama</p>
+</header>
+
+<section>
+    <h2>Professional Summary</h2>
+    <p>Accomplished Front-End Developer and senior engineer with 8+ years of experience building scalable applications that boost customer satisfaction and reduce code complexity. Guided teams from concept to launch, consistently delivering MVPs ahead of schedule and increasing team output. Expertise in React, Angular, Python, Azure, GCP, and WCAG accessibility.</p>
+</section>
+
+<section>
+    <h2>Leadership Philosophy</h2>
+    <p>I believe in 'Code with Purpose'—building accessible, scalable solutions while mentoring developers to become problem-solvers, not just programmers.</p>
+</section>
+
+<section>
+    <h2>Key Achievements</h2>
+    <!-- Achievements remain the same, just background now dark -->
+    <div class="achievement-card">
+        <h4><span class="company-badge" style="background-color:#0052cc;">Avenu Insights</span></h4>
+        <p>Streamlined permit portal from 9 screens to 3, reducing support tickets by <span class="metric">25%</span>, increasing engagement by <span class="metric">30%</span>, and improving deployment efficiency by <span class="metric">40%</span>.</p>
+    </div>
+    <div class="achievement-card">
+        <h4><span class="company-badge" style="background-color:#ff6600;">Frontier Technology</span></h4>
+        <p>Delivered Analysis of Alternatives app 3 days early; saved <span class="metric">$250,000</span> in operational costs.</p>
+    </div>
+    <div class="achievement-card">
+        <h4><span class="company-badge" style="background-color:#b3001b;">Traveler’s Insurance</span></h4>
+        <p>Built enterprise-grade portals reducing handling time by <span class="metric">20%</span> and increasing sign-ups by <span class="metric">18%</span>. Standardized SASS-based styles, cutting UI support tickets by <span class="metric">30%</span> and reducing code complexity by <span class="metric">40%</span>.</p>
+    </div>
+    <div class="achievement-card">
+        <h4><span class="company-badge" style="background-color:#990099;">Farm Bureau Insurance</span></h4>
+        <p>Modernized React + Angular interfaces, reducing customer complaints by <span class="metric">40%</span>. Optimized PostgreSQL queries to cut report generation time by <span class="metric">15%</span> and integrated secure APIs for eligibility and claims processing, boosting accuracy and efficiency.</p>
+    </div>
+    <div class="achievement-card">
+        <h4><span class="company-badge" style="background-color:#009933;">nSide</span></h4>
+        <p>Launched React Native mobile app with <span class="metric">99.7%</span> crash-free sessions. Reduced support tickets by <span class="metric">60%</span> and saved <span class="metric">30%</span> dev time using a reusable component library.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Impact Dashboard</h2>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#0052cc;">Avenu Insights</span> Deployment Efficiency</label>
+        <div class="bar-container" title="Boosted deployment efficiency by 40%">
+            <div class="bar" style="width: 40%; background-color:#0052cc;">40%</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#0052cc;">Avenu Insights</span> User Engagement</label>
+        <div class="bar-container" title="Increased user engagement by 30%">
+            <div class="bar" style="width: 30%; background-color:#0052cc;">30%</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#0052cc;">Avenu Insights</span> Support Ticket Reduction</label>
+        <div class="bar-container" title="Reduced support tickets by 25%">
+            <div class="bar" style="width: 25%; background-color:#0052cc;">25%</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#ff6600;">Frontier Technology</span> Cost Savings</label>
+        <div class="bar-container" title="Saved $250,000 in operational costs">
+            <div class="bar" style="width: 100%; background-color:#ff6600;">$250k</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#b3001b;">Traveler’s Insurance</span> Support & Engagement</label>
+        <div class="bar-container" title="Reduced handling time 20% & increased sign-ups 18%">
+            <div class="bar" style="width: 18%; background-color:#b3001b;">18%</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#990099;">Farm Bureau Insurance</span> Customer Complaints Reduction</label>
+        <div class="bar-container" title="Reduced customer complaints by 40%">
+            <div class="bar" style="width: 40%; background-color:#990099;">40%</div>
+        </div>
+    </div>
+    <div class="dashboard-bar">
+        <label><span class="company-badge" style="background-color:#009933;">nSide</span> Dev Time Saved</label>
+        <div class="bar-container" title="Saved 30% development time across teams">
+            <div class="bar" style="width: 30%; background-color:#009933;">30%</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Education & Certifications</h2>
+    <ul>
+        <li>Ph.D. Candidacy, Higher Education Leadership | NorthCentral University</li>
+        <li>MA, Teaching with Technology | Ashford University | GPA: 4.0</li>
+        <li>BS, Computer Science, Cognitive Science | Central Michigan University | GPA: 3.7</li>
+        <li>AWS Certified Cloud Practitioner</li>
+        <li>SAFe Certified Agile Practitioner</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Core Skills</h2>
+    <ul>
+        <li>Frontend: React, Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Redux, SPA, Bootstrap, Material UI, PHP</li>
+        <li>Backend Development: .NET Core, Node.js, RESTful APIs, SOAP, Microservices</li>
+        <li>Databases: SQL Server, NoSQL, Query Optimization, GCP Firestore, MongoDB</li>
+        <li>Cloud: GCP/Azure, Docker, CI/CD</li>
+        <li>Testing: Selenium, TDD</li>
+        <li>Security & Compliance: WCAG 2.1 AA, Section 508, OAuth 2.0, JWT, OWASP Best Practices</li>
+        <li>Development Practices: Agile/Scrum, Git/GitHub, Team Leadership, Technical Mentoring</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Personal Development</h2>
+    <p>Passionate about accessibility, scalable architecture, and mentoring the next generation of developers. U.S. citizen. Eligible for DOD Secret Clearance.</p>
+</section>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const bars = document.querySelectorAll(".bar");
+    bars.forEach(bar => {
+        const width = bar.style.width;
+        bar.style.width = "0";
+        setTimeout(() => { bar.style.width = width; }, 100);
+    });
+
+    const cards = document.querySelectorAll(".achievement-card");
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if(entry.isIntersecting) { entry.target.classList.add("visible"); }
+        });
+    }, { threshold: 0.2 });
+
+    cards.forEach(card => observer.observe(card));
+});
+</script>
+
+</body>
+</html>
